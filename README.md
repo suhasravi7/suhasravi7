@@ -1,6 +1,6 @@
 ## Hi, I'm Suhas 👋
 
-**Staff Software Engineer at Zscaler.** I build and debug the cloud infrastructure Zero Trust security runs on: the part that has to provision cleanly, scale under load, and keep passing traffic when something underneath quietly breaks.
+**Software Engineer at Zscaler.** I build and debug the cloud infrastructure Zero Trust security runs on: the part that has to provision cleanly, scale under load, and keep passing traffic when something underneath quietly breaks.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/suhas-r-97a508165/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:visitsuhasr@gmail.com)
@@ -13,7 +13,7 @@
 
 ### Background
 
-**Zscaler** · Staff SDE · cloud networking and distributed platforms on AWS
+**Zscaler** · Software Engineer · cloud networking and distributed platforms on AWS
 **Cisco** · Software Engineer 3 · Zero Trust Network Access, HTTP/2 and SNI proxies, custom TLS, 200K concurrent sessions
 **Versa Networks** · Software Engineer · PKI with ACME, OCSP, SCEP
 
